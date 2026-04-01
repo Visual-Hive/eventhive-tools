@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "updated_at": "2026-04-01T00:00:00Z",
+  "methodology": "https://github.com/Visual-Hive/ai-coding-docs",
+  "tools": [
+    {
+      "slug": "briefing-generator",
+      "repo_slug": "briefing-generator",
+      "name": "Briefing Generator",
+      "description": "Generate professional briefing documents for clients, crew, speakers, sponsors, and exhibitors — automatically populated with live data from your other EventHive tools.",
+      "category": "operations",
+      "difficulty": "intermediate",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-briefing-generator",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": false,
+      "related_tools": [
+        "speaker-programme",
+        "sponsor-deliverables",
+        "exhibitor-manager",
+        "event-ops-tracker"
+      ]
+    },
+    {
+      "slug": "budget-tracker",
+      "repo_slug": "budget-tracker",
+      "name": "Event Budget Tracker",
+      "description": "Financial planning and variance tracking with industry-standard cost categories, budget/actual/variance columns, RAG status per line item, scenario modelling, PO & invoice tracking, and CSV/PDF export.",
+      "category": "finance",
+      "difficulty": "intermediate",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-budget-tracker",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": false,
+      "related_tools": [
+        "sponsor-deliverables",
+        "exhibitor-manager"
+      ]
+    },
+    {
+      "slug": "comms-timeline",
+      "repo_slug": "comms-timeline",
+      "name": "Communications Timeline",
+      "description": "The marketing control room for your event. Plan and visualise all outbound communications — email campaigns, social posts, press releases — on a visual calendar with audience segmentation and approval workflow.",
+      "category": "marketing",
+      "difficulty": "intermediate",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-comms-timeline",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": false,
+      "related_tools": [
+        "speaker-programme",
+        "sponsor-deliverables"
+      ]
+    },
+    {
+      "slug": "event-countdown-planner",
+      "repo_slug": "countdown-planner",
+      "name": "Event Countdown Task Generator",
+      "description": "Generate a complete reverse-timeline task plan from T-16 weeks to post-event. Edit tasks in a slide-out panel, export as reusable templates, and push tasks directly to the Ops Tracker.",
+      "category": "planning",
+      "difficulty": "beginner",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-countdown-planner",
+      "has_docker": false,
+      "has_ai_features": true,
+      "requires_backend": true,
+      "data_space": "event-operations",
+      "related_tools": [
+        "event-ops-tracker",
+        "team-workload-heatmap",
+        "post-event-report",
+        "run-sheet"
+      ]
+    },
+    {
+      "slug": "event-crm",
+      "repo_slug": "event-crm",
+      "name": "Event CRM — Deal Pipeline",
+      "description": "Lightweight deal pipeline for event sales teams. Track sponsor prospects, exhibitor outreach, and partnership deals with staleness alerts, deal scoring, and weighted pipeline value.",
+      "category": "analytics",
+      "difficulty": "intermediate",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-event-crm",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": true,
+      "data_space": "event-sales",
+      "related_tools": [
+        "sponsor-deliverables",
+        "exhibitor-manager"
+      ]
+    },
+    {
+      "slug": "event-ops-tracker",
+      "repo_slug": "ops-tracker",
+      "name": "Event Ops Task & Supplier Tracker",
+      "description": "Kanban-style pipeline for managing supplier communications across your event. Track tasks from first contact to confirmed — with staleness alerts when suppliers go quiet.",
+      "category": "operations",
+      "difficulty": "intermediate",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-ops-tracker",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": true,
+      "data_space": "event-operations",
+      "related_tools": [
+        "supplier-response-dashboard",
+        "event-countdown-planner",
+        "team-workload-heatmap",
+        "briefing-generator"
+      ]
+    },
+    {
+      "slug": "exhibitor-manager",
+      "repo_slug": "exhibitor-manager",
+      "name": "Exhibitor Manager",
+      "description": "Complete exhibition management hub: stand/booth inventory, exhibitor profiles, visual floor plan with colour-coded allocation, logistics scheduling, requirements tracking, and exhibitor manual generator.",
+      "category": "operations",
+      "difficulty": "intermediate",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-exhibitor-manager",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": false,
+      "related_tools": [
+        "lead-capture",
+        "budget-tracker",
+        "registration-manager"
+      ]
+    },
+    {
+      "slug": "hivemap",
+      "repo_slug": "hivemap",
+      "name": "HiveMap — Interactive Venue Map",
+      "description": "Interactive venue map with admin floor plan editor, stand/POI placement, multi-floor navigation, human-path wayfinding, and public attendee viewer with search and route planning.",
+      "category": "operations",
+      "difficulty": "advanced",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-hivemap",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": false,
+      "related_tools": [
+        "exhibitor-manager",
+        "registration-manager"
+      ]
+    },
+    {
+      "slug": "knowledge-chat",
+      "repo_slug": "knowledge-chat",
+      "name": "Knowledge Chat",
+      "description": "AI-powered chat widget that answers questions using your uploaded documents. Upload PDFs, Word docs, spreadsheets and JSON files — the widget finds relevant information using RAG and responds in plain language.",
+      "category": "ai",
+      "difficulty": "intermediate",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-knowledge-chat",
+      "has_docker": true,
+      "has_ai_features": true,
+      "requires_backend": true,
+      "related_tools": []
+    },
+    {
+      "slug": "lead-capture",
+      "repo_slug": "lead-capture",
+      "name": "Lead Capture",
+      "description": "Mobile-first lead capture and qualification tool for exhibitors and sponsors. Quick-add leads on the show floor, score with BANT criteria, generate follow-up tasks, and export CRM-ready CSVs.",
+      "category": "operations",
+      "difficulty": "beginner",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-lead-capture",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": false,
+      "related_tools": [
+        "exhibitor-manager",
+        "event-crm"
+      ]
+    },
+    {
+      "slug": "post-event-report",
+      "repo_slug": "post-event-report",
+      "name": "Post-Event Report Generator",
+      "description": "Build a leadership-ready post-event report in minutes. Fill in attendance, budget, NPS, supplier ratings, and lessons learned — then export a polished PDF. Pulls linked data from the Countdown Planner automatically.",
+      "category": "reporting",
+      "difficulty": "beginner",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-post-event-report",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": true,
+      "related_tools": [
+        "event-countdown-planner",
+        "event-ops-tracker",
+        "budget-tracker"
+      ]
+    },
+    {
+      "slug": "registration-manager",
+      "repo_slug": "registration-manager",
+      "name": "Registration Manager",
+      "description": "Attendee registration management hub. Import from CSV or manual entry, manage ticket types with pricing tiers, track check-in on event day, generate printable badges, and analyse registration metrics.",
+      "category": "operations",
+      "difficulty": "intermediate",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-registration-manager",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": false,
+      "related_tools": [
+        "lead-capture",
+        "hivemap",
+        "briefing-generator"
+      ]
+    },
+    {
+      "slug": "risk-assessment-compiler",
+      "repo_slug": "risk-assessment-compiler",
+      "name": "Risk Assessment Compiler",
+      "description": "Compile your completed risk register from the Risk Assessment Wizard into a formatted document. Includes venue hazard summary, scoring methodology, control measures, and supplier RA status. Export to PDF, CSV, or JSON.",
+      "category": "safety",
+      "difficulty": "beginner",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-risk-assessment-compiler",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": true,
+      "related_tools": [
+        "risk-assessment-wizard"
+      ]
+    },
+    {
+      "slug": "risk-assessment-wizard",
+      "repo_slug": "risk-assessment-wizard",
+      "name": "Risk Assessment Wizard",
+      "description": "AI-powered step-by-step wizard that turns your venue's generic risk assessment PDF into a complete event-specific risk register. Upload the venue PDF, import supplier data, and walk through each risk area.",
+      "category": "safety",
+      "difficulty": "advanced",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-risk-assessment-wizard",
+      "has_docker": false,
+      "has_ai_features": true,
+      "requires_backend": true,
+      "data_space": "event-risk",
+      "related_tools": [
+        "risk-assessment-compiler",
+        "event-ops-tracker"
+      ]
+    },
+    {
+      "slug": "run-sheet",
+      "repo_slug": "run-sheet",
+      "name": "Run Sheet / Show Flow",
+      "description": "Minute-by-minute production schedule with parallel track management, cascade timing recalculation, and Live Mode for real-time event-day execution. Auto-seeds from Countdown Planner.",
+      "category": "operations",
+      "difficulty": "intermediate",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-run-sheet",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": false,
+      "related_tools": [
+        "event-countdown-planner",
+        "speaker-programme"
+      ]
+    },
+    {
+      "slug": "speaker-programme",
+      "repo_slug": "speaker-programme",
+      "name": "Speaker Programme Manager",
+      "description": "End-to-end speaker management: profile CRUD, session scheduling, multi-track agenda builder with conflict detection, requirements tracking, speaker status pipeline, communication log, and export to PDF/CSV.",
+      "category": "content",
+      "difficulty": "intermediate",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-speaker-programme",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": false,
+      "related_tools": [
+        "run-sheet",
+        "comms-timeline",
+        "briefing-generator"
+      ]
+    },
+    {
+      "slug": "sponsor-deliverables",
+      "repo_slug": "sponsor-deliverables",
+      "name": "Sponsor Deliverables Tracker",
+      "description": "Full sponsor lifecycle management: profile CRUD with tier colour coding, package templates with auto-populated deliverables, promised-vs-delivered matrix with RAG status, payment tracking, and ROI dashboard.",
+      "category": "commercial",
+      "difficulty": "intermediate",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-sponsor-deliverables",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": false,
+      "related_tools": [
+        "budget-tracker",
+        "comms-timeline",
+        "briefing-generator",
+        "event-crm"
+      ]
+    },
+    {
+      "slug": "sponsor-roi-calculator",
+      "repo_slug": "sponsor-roi-calculator",
+      "name": "Sponsor ROI Calculator",
+      "description": "Interactive calculator that helps sponsors estimate their return on investment. Supports multiple tiers with custom pricing and configurable metrics including reach, leads, brand exposure, and deal value.",
+      "category": "analytics",
+      "difficulty": "beginner",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-sponsor-roi-calculator",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": false,
+      "related_tools": [
+        "sponsor-deliverables"
+      ]
+    },
+    {
+      "slug": "supplier-response-dashboard",
+      "repo_slug": "supplier-dashboard",
+      "name": "Supplier Response Dashboard",
+      "description": "Focused supplier communications view that reads live data from the Ops Tracker. See response rates, who has gone quiet, and what needs urgent follow-up — in one glance.",
+      "category": "operations",
+      "difficulty": "beginner",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-supplier-dashboard",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": true,
+      "related_tools": [
+        "event-ops-tracker"
+      ]
+    },
+    {
+      "slug": "team-workload-heatmap",
+      "repo_slug": "workload-heatmap",
+      "name": "Team Workload Heatmap",
+      "description": "Visualise your team's workload week by week from T-12 to T+1. Spot bottlenecks before they hit, rebalance task loads across the team, and export a clean heatmap for leadership reviews.",
+      "category": "planning",
+      "difficulty": "intermediate",
+      "repo": "https://github.com/Visual-Hive/eventhive-tool-workload-heatmap",
+      "has_docker": false,
+      "has_ai_features": false,
+      "requires_backend": true,
+      "related_tools": [
+        "event-ops-tracker",
+        "event-countdown-planner"
+      ]
+    }
+  ]
+}
